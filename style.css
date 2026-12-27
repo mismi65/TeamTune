@@ -263,6 +263,7 @@ footer .brand{font-size:18px;margin-bottom:10px;}
 footer .brand span{color:var(--teal);}
 footer .contact{font-size:14px;color:var(--text-soft);}
 footer .contact a:hover{color:var(--teal);}
+footer .privacy{font-size:13px;color:var(--text-soft);margin-top:10px;}
 
 @media (max-width:720px){
   .diensten-grid{grid-template-columns:1fr;}
